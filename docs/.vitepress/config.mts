@@ -75,15 +75,15 @@ export default defineConfig({
   themeConfig: {
     logo: "/logo.png",
     nav: [
-      { text: "源码", link: "https://github.com/litongjava/api-table" },
+      { text: "源码", link: "https://github.com/io-nexus/api-table" },
       { text: "全部项目", link: "https://io.nexus/projects" },
       { text: "Tio Boot", link: "https://tio-boot.com/" },
     ],
     sidebar,
-    socialLinks: [{ icon: "github", link: "https://github.com/litongjava/api-table-docs" }],
+    socialLinks: [{ icon: "github", link: "https://github.com/io-nexus/api-table-docs" }],
     search: { provider: "local" },
     editLink: {
-      pattern: "https://github.com/litongjava/api-table-docs/edit/main/docs/:path",
+      pattern: "https://github.com/io-nexus/api-table-docs/edit/main/docs/:path",
       text: "编辑此页",
     },
     outline: { level: [2, 3], label: "本页目录" },
