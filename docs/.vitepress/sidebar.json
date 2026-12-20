@@ -65,6 +65,10 @@
       {
         "text": "TQL（Table SQL）前端输入规范",
         "link": "/15"
+      },
+      {
+        "text": "资源 CRUD 与字段元数据",
+        "link": "/16"
       }
     ]
   }
